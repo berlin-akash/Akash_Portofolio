@@ -1,0 +1,84 @@
+{
+  "name": "Akash",
+  "title": "Robotics Engineer",
+  "summary": "Recent Robotics Engineering graduate with strong foundations in mechanical design, C++, Python, and ROS. Developed award-winning automation solutions for academic projects, seeking to apply skills in AI-driven robotics to contribute to a forward-thinking firm.",
+  
+  "contact": {
+    "phone": "+91 6374412879",
+    "email": "akashbro057@gmail.com",
+    "address": "Tenkasi-627 811, Tamil Nadu, India"
+  },
+
+  "skills": {
+    "technical": [
+      "Basics of Automation",
+      "Arduino Coding",
+      "Mobile Robotics",
+      "C++",
+      "HTML",
+      "CSS"
+    ],
+    "soft": [
+      "Communication",
+      "Teamwork",
+      "Adaptability",
+      "Problem Solving",
+      "Resilience"
+    ]
+  },
+
+  "education": [
+    {
+      "duration": "2020-2021",
+      "level": "Higher Studies",
+      "institution": "Veeramamunivar R.C Hr Sec School"
+    },
+    {
+      "duration": "2021-2025",
+      "degree": "Bachelor of Engineering in Robotics and Automation",
+      "institution": "Loyola Institute of Technology and Science"
+    }
+  ],
+
+  "languages": [
+    "Tamil",
+    "English"
+  ],
+
+  "projects": [
+    {
+      "name": "Autonomous Obstacle Avoidance Robot",
+      "description": [
+        "Built a robot that detects and avoids obstacles automatically",
+        "Used sensors for real-time obstacle detection",
+        "Implemented microcontroller-based control for smooth movement"
+      ]
+    },
+    {
+      "name": "Bluetooth Controlled Robotic Race Car",
+      "description": [
+        "Developed a race car controlled using a mobile Bluetooth app",
+        "Added movement controls (forward, reverse, left, right)",
+        "Optimized speed and turning stability"
+      ]
+    },
+    {
+      "name": "Ultrasonic Sensor-Based Obstacle Detection Robot",
+      "description": [
+        "Created a robot using ultrasonic sensors to detect obstacles",
+        "Programmed automatic guidance to avoid collisions",
+        "Improved sensor accuracy and response time"
+      ]
+    },
+    {
+      "name": "Container Yard Layout Optimization Robot",
+      "description": [
+        "Designed a robot to improve container yard movement and speed",
+        "Used simple algorithms for path optimization",
+        "Increased efficiency with better route planning"
+      ]
+    }
+  ],
+
+  "declaration": "I hereby declare that the above information is true to the best of my knowledge and belief and I will be sincere and honest in my work."
+}

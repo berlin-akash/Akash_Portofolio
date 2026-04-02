@@ -1,0 +1,59 @@
+.env
+env
+main.html
+index.html
+venv
+
+# 🔐 Environment variables
+.env
+.env.*
+*.env
+
+# 🐍 Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 📦 Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# 🧪 Flask instance folder (config, db, etc.)
+instance/
+
+# 🗃️ SQLite database files
+*.db
+*.sqlite3
+
+# 📁 Logs
+*.log
+
+# 📦 Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 🧰 VS Code / IDE settings
+.vscode/
+.idea/
+
+# 🧾 OS files
+.DS_Store
+Thumbs.db
+
+# 📊 Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 🔥 Temporary files
+*.swp
+*.tmp
+
+# 📂 Uploads (if you store user files)
+uploads/
+
+# 🔑 API keys or secrets
+config.py
+secrets.json
