@@ -1,148 +1,226 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Akash</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Akash</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
+<!-- Same Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
-        body {
-            background: linear-gradient(135deg, #1e1e2f, #2c2c54);
-            color: #fff;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
 
-        /* Navbar */
-        nav {
-            background: rgba(0,0,0,0.3);
-            padding: 15px 30px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+body {
+    background: radial-gradient(circle at 20% 20%, #1a1a1a, #000);
+    color: #fff;
+}
 
-        nav h2 {
-            color: #00f5d4;
-        }
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+}
 
-        nav a {
-            color: #fff;
-            text-decoration: none;
-            margin-left: 20px;
-            transition: 0.3s;
-        }
+.logo {
+    color: #ff7a00;
+    font-size: 24px;
+    font-weight: 700;
+}
 
-        nav a:hover {
-            color: #00f5d4;
-        }
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #ccc;
+    position: relative;
+}
 
-        /* Container */
-        .container {
-            max-width: 900px;
-            margin: 60px auto;
-            padding: 20px;
-            text-align: center;
-        }
+.nav-links a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: #ff7a00;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
 
-        .card {
-            background: rgba(255,255,255,0.08);
-            padding: 30px;
-            border-radius: 15px;
-            backdrop-filter: blur(10px);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
-        }
+.nav-links a:hover::after {
+    width: 100%;
+}
 
-        h1 {
-            margin-bottom: 20px;
-            color: #00f5d4;
-        }
+/* Container */
+.container {
+    width: 85%;
+    margin: auto;
+    margin-top: 60px;
+}
 
-        p {
-            line-height: 1.6;
-            margin-bottom: 15px;
-            font-size: 16px;
-        }
+/* About Layout */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
 
-        .skills {
-            margin-top: 20px;
-        }
+/* Image */
+.about-img {
+    position: relative;
+}
 
-        .skills span {
-            display: inline-block;
-            background: #00f5d4;
-            color: #000;
-            padding: 8px 12px;
-            border-radius: 20px;
-            margin: 5px;
-            font-size: 14px;
-            font-weight: bold;
-        }
+.about-img img {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ff7a00;
+    box-shadow: 0 0 60px rgba(255,122,0,0.5);
+}
 
-        footer {
-            text-align: center;
-            margin-top: 40px;
-            padding: 15px;
-            font-size: 14px;
-            opacity: 0.7;
-        }
-    </style>
+.circle {
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    background: radial-gradient(circle, rgba(255,122,0,0.3), transparent 70%);
+    border-radius: 50%;
+    filter: blur(40px);
+    top: -30px;
+    left: -30px;
+}
+
+/* Text */
+.about-text {
+    max-width: 550px;
+}
+
+.about-text h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ff7a00, #ffb347);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-text p {
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+.skills {
+    margin-top: 20px;
+}
+
+.skills span {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: #ff7a00;
+    color: #000;
+}
+
+/* Glass Card */
+.card {
+    margin-top: 50px;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
 </head>
+
 <body>
 
-    <!-- Navbar -->
-    <nav>
-        <h2>Akash AI</h2>
-        <div>
-            <a href="/">Home</a>
-            <a href="/about">About</a>
-            <a href="/projects">Projects</a>
-        </div>
-    </nav>
+<!-- Navbar -->
+<nav>
+    <div class="logo">AKASH</div>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Portfolio</a>
+    </div>
+</nav>
+
+<div class="container">
 
     <!-- About Section -->
-    <div class="container">
-        <div class="card">
+    <section class="about">
+
+        <!-- Image -->
+        <div class="about-img">
+            <div class="circle"></div>
+            <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Akash">
+        </div>
+
+        <!-- Text -->
+        <div class="about-text">
             <h1>About Me</h1>
 
             <p>
-                Hi 👋 I'm <strong>Akash</strong>, a passionate developer who loves building
-                AI-powered applications and smart web solutions.
+                Hi 👋 I'm Akash, an AI Developer passionate about building
+                smart applications and modern web experiences.
             </p>
 
             <p>
-                I specialize in Python, Flask, and AI integrations. I enjoy creating
-                chatbots, automation tools, and modern web applications that solve
-                real-world problems.
+                I specialize in Flask, Python, and AI integrations. I love
+                creating chatbots, automation tools, and solving real-world problems.
             </p>
 
             <p>
-                My goal is to become a top AI engineer and build impactful technology.
-                lol 😄
+                My mission is to become a top AI engineer and build impactful tech. lol 😄
             </p>
 
             <!-- Skills -->
             <div class="skills">
-                <h3>Skills</h3>
                 <span>Python</span>
                 <span>Flask</span>
-                <span>AI / ML</span>
+                <span>AI</span>
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
             </div>
+
         </div>
+
+    </section>
+
+    <!-- Extra Card -->
+    <div class="card">
+        <h2 style="color:#ff7a00;">Why Choose Me?</h2>
+        <p style="color:#ccc; margin-top:10px;">
+            I combine creativity with technical skills to build intelligent,
+            user-friendly applications that stand out.
+        </p>
     </div>
 
-    <!-- Footer -->
-    <footer>
-        © 2026 Akash | Built with ❤️ using Flask
-    </footer>
+</div>
 
 </body>
 </html>

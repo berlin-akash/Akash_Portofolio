@@ -2,65 +2,216 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Akash Projects</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects - Akash</title>
+
+<!-- Same Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
 body {
-  font-family: Arial;
-  margin: 0;
-  background: #f5f7fa;
+    background: radial-gradient(circle at 20% 20%, #1a1a1a, #000);
+    color: #fff;
 }
 
+/* Navbar */
 nav {
-  background: #111;
-  padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
 }
 
-nav a {
-  color: white;
-  margin-right: 20px;
-  text-decoration: none;
+.logo {
+    color: #ff7a00;
+    font-size: 24px;
+    font-weight: 700;
 }
 
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #ccc;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: #ff7a00;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* Container */
 .container {
-  padding: 40px;
+    width: 85%;
+    margin: auto;
+    margin-top: 60px;
 }
 
-.project {
-  background: white;
-  padding: 20px;
-  margin-bottom: 15px;
-  border-radius: 10px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+/* Title */
+.title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title h1 {
+    font-size: 40px;
+    background: linear-gradient(90deg, #ff7a00, #ffb347);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Grid */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Card */
+.card {
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.3s;
+    position: relative;
+}
+
+/* Glow effect */
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 15px;
+    padding: 1px;
+    background: linear-gradient(90deg, #ff7a00, transparent);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+}
+
+/* Hover */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(255,122,0,0.3);
+}
+
+/* Card Content */
+.card h3 {
+    color: #ff7a00;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #ccc;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.btn {
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+.view {
+    background: linear-gradient(90deg, #ff7a00, #ffb347);
+    color: #fff;
+}
+
+.code {
+    border: 1px solid #555;
+    color: #ccc;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    nav {
+        padding: 20px;
+    }
 }
 </style>
 </head>
 
 <body>
+
+<!-- Navbar -->
 <nav>
-  <a href="{{ url_for('home') }}">Home</a>
-  <a href="{{ url_for('about') }}">About</a>
-  <a href="{{ url_for('projects') }}">Projects</a>
+    <div class="logo">AKASH</div>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Portfolio</a>
+    </div>
 </nav>
 
 <div class="container">
 
-  <h1>My Projects 🚀</h1>
+    <!-- Title -->
+    <div class="title">
+        <h1>My Projects</h1>
+    </div>
 
-  <div class="project">
-    <h3>AI Chatbot</h3>
-    <p>Flask + LangChain chatbot with voice support.</p>
-  </div>
+    <!-- Projects Grid -->
+    <div class="projects-grid">
 
-  <div class="project">
-    <h3>Emotion Detection</h3>
-    <p>Deep learning model to detect emotions from images.</p>
-  </div>
+        <!-- Project 1 -->
+        <div class="card">
+            <h3>AI Chatbot</h3>
+            <p>Flask-based AI chatbot using Groq API with memory and voice support.</p>
+            <a href="#" class="btn view">Live</a>
+            <a href="#" class="btn code">Code</a>
+        </div>
 
-  <div class="project">
-    <h3>Portfolio Website</h3>
-    <p>Personal portfolio with integrated AI assistant.</p>
-  </div>
+        <!-- Project 2 -->
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>Modern responsive portfolio with premium UI and animations.</p>
+            <a href="#" class="btn view">Live</a>
+            <a href="#" class="btn code">Code</a>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="card">
+            <h3>Resume Parser</h3>
+            <p>AI-powered tool to extract and structure resume data into JSON.</p>
+            <a href="#" class="btn view">Live</a>
+            <a href="#" class="btn code">Code</a>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="card">
+            <h3>Voice Assistant</h3>
+            <p>Web-based voice assistant with speech recognition and TTS.</p>
+            <a href="#" class="btn view">Live</a>
+            <a href="#" class="btn code">Code</a>
+        </div>
+
+    </div>
 
 </div>
 
